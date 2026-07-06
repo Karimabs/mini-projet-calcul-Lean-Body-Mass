@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="norme_lbm_homme">38.0</string>
+    <string name="norme_lbm_femme">24.0</string>
+</resources>
